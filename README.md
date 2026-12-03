@@ -3,6 +3,8 @@
 periodo: Septiembre -Diciembre 2026
 Autor: Jennifer Anel Canales Martinez
 
+[Visitar la página del Congreso NEXT](https://jenncanm.github.io/PRACTICABDN_240556/)
+
 ### Tabla de Prácticas de la Materia
 
 | No. | Nombre | Descripción | Potenciador | Estatus |
