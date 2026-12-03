@@ -3,7 +3,7 @@
 periodo: Septiembre -Diciembre 2026
 Autor: Jennifer Anel Canales Martinez
 
-[Visitar la página del Congreso NEXT](https://jenncanm.github.io/PRACTICABDN_240556/)
+[Linea del tiempo Congreso NEXT 2026](https://jenncanm.github.io/PRACTICABDN_240556/CongresoNEXT/)
 
 ### Tabla de Prácticas de la Materia
 
