@@ -13,3 +13,5 @@ Autor: Jennifer Anel Canales Martinez
 | 2. | Conexiones Remotas para Bases de Datos SQL | Crear y administrar usuarios y privilegios para conexiones desde internet o redes locales | 60 | 🟢 Concluida |
 | 3. | Conexiones Remotas para Bases de Datos SQL | Crear y administrar usuarios y privilegios para conexiones desde internet o redes locales | 60 | 🟢 Concluida |
 | 4. | Conexiones Remotas para Bases de Datos SQL | Crear y administrar usuarios y privilegios para conexiones desde internet o redes locales | 60 | 🟢 Concluida |
+
+[Linea del tiempo Congreso NEXT 2026](https://jenncanm.github.io/PRACTICABDN_240556/CongresoNEXT/)
