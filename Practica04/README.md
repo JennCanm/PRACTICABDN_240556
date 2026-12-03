@@ -1,12 +1,13 @@
 # Prácticas de la Asignatura de Base de Datos en la Nube
+
 ## Ingeniería en Tecnologías de la Información e Innovación Digital
 
-Periodo: Septiembre - Diciembre 2026  
-Autor: Jennifer Anel Canales Martinez
+**Periodo:** Septiembre – Diciembre 2026  
+**Autor:** Jennifer Anel Canales Martinez
 
-### Práctica 04: Documentación de Base de Datos
+## Práctica 04: Documentación de Base de Datos
 
-#### Enlaces de documentación interactiva — db_test · Respaldo 4
+### Enlaces de documentación interactiva — db_test · Respaldo 4
 
 Los siguientes enlaces abren las páginas HTML publicadas en GitHub Pages:
 
